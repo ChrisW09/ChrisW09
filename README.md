@@ -4,19 +4,20 @@
 Professor of Business Data Science · Hochschule Bielefeld (HSBI)  
 Former Technical Lead Analytics & Artificial Intelligence @ BASF
 
-I work at the intersection of **Artificial Intelligence, Business Data Science, and open-source software**, translating cutting-edge research into production-ready AI systems. My research focuses on **Generative AI, agentic AI systems, tabular deep learning, machine learning, and statistics**, with a strong emphasis on bridging academic innovation and real-world industrial applications.
+I work at the intersection of **Artificial Intelligence, Business Data Science, and open-source software**, translating research into practical AI systems. My research focuses on **Generative AI, agentic AI systems, tabular deep learning, machine learning, and statistics**, with a strong emphasis on bridging academic innovation and real-world industrial applications.
 
 ---
 
 ## 🌍 Connect
 
 - 🌐 **[Prof. Weisser AI – Research, Open Source & Consulting](https://www.profweisser-ai.de)**
-- 🎓 **[HSBI Profile](https://www.hsbi.de/personenverzeichnis/christoph-weisser)**
-- 📚 **[Google Scholar](https://scholar.google.com/citations?user=YpwYTioAAAAJ&hl=de)**
+- 🎓 **[HSBI Profile](https://www.hsbi.de/personenverzeichnis/personenverzeichnisf/christoph-weisser)**
+- 📚 **[Google Scholar](https://scholar.google.com/citations?user=YpwYTioAAAAJ&hl=en)**
 - 💼 **[LinkedIn](https://www.linkedin.com/in/christophweisser/)**
-- 📸 **[Instagram](https://www.instagram.com/christoph.j.weisser/)**
+- ▶️ **[YouTube – Statistics, Data Science & AI](https://www.youtube.com/@christoph.j.weisser)**
+- 📸 **[Instagram – Educational Videos & Academic Life](https://www.instagram.com/christoph.j.weisser/)**
 - ✍️ **[Medium](https://medium.com/@christoph.j.weisser28)**
-- 🌍 **[Bridging AI and Society Summer Schools](https://bridgingaiandsociety.org)**
+- 🌍 **[Bridging AI & Society Summer Schools](https://bridgingaiandsociety.org)**
 
 ---
 
@@ -36,6 +37,10 @@ I work at the intersection of **Artificial Intelligence, Business Data Science, 
 
 ### 🎓 Data Science and Applied AI Education
 
+Why does statistics matter beyond the exam? On **[YouTube](https://www.youtube.com/@christoph.j.weisser)** and **[Instagram](https://www.instagram.com/christoph.j.weisser/)**, I share short educational videos connecting statistics, data science, and AI with real-world questions—through clear explanations, practical examples, and challenges to our intuition.
+
+For hands-on learning, explore my open teaching resources:
+
 - **[Python for AI-Driven Automation](https://github.com/ChrisW09/Python-for-AI-Driven-Automation)** – A practical, self-paced course taking you from your first line of Python to building AI-powered automation.
 - **[Quantitative Research Methods](https://github.com/ChrisW09/Quantitative-Research-Methods)** – University course materials covering statistics and machine learning, with lecture slides, hands-on labs, mock exams, and datasets, based on *An Introduction to Statistical Learning with Applications in Python*.
 - **[Bridging AI & Society Summer Schools](https://github.com/BridgingAISocietySummerSchools)** – Educational resources connecting the technical foundations of AI with its ethical, legal, and societal dimensions.
@@ -51,4 +56,4 @@ I work at the intersection of **Artificial Intelligence, Business Data Science, 
 
 ---
 
-⭐ **Research • Open Source • Industry**
+⭐ **Research • Teaching • Open Source • Industry**
