@@ -16,6 +16,7 @@ I work at the intersection of **Artificial Intelligence, Business Data Science, 
 - 💼 **[LinkedIn](https://www.linkedin.com/in/christophweisser/)**
 - ▶️ **[YouTube – Statistics, Data Science & AI](https://www.youtube.com/@christoph.j.weisser)**
 - 📸 **[Instagram – Educational Videos & Academic Life](https://www.instagram.com/christoph.j.weisser/)**
+- 🎵 **[TikTok – Statistics, Data Science & AI](https://www.tiktok.com/@profweisser)**
 - ✍️ **[Medium](https://medium.com/@christoph.j.weisser28)**
 - 🌍 **[Bridging AI & Society Summer Schools](https://bridgingaiandsociety.org)**
 
