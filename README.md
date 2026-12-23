@@ -14,7 +14,7 @@ I work at the intersection of **Artificial Intelligence, Business Data Science, 
 - 🎓 **[HSBI Profile](https://www.hsbi.de/personenverzeichnis/personenverzeichnisf/christoph-weisser)**
 - 📚 **[Google Scholar](https://scholar.google.com/citations?user=YpwYTioAAAAJ&hl=en)**
 - 💼 **[LinkedIn](https://www.linkedin.com/in/christophweisser/)**
-- ▶️ **[YouTube – Statistics, Data Science & AI](https://www.youtube.com/@christoph.j.weisser)**
+- ▶️ **[YouTube – Statistics, Data Science & AI](https://www.youtube.com/@profweisser)**
 - 📸 **[Instagram – Educational Videos & Academic Life](https://www.instagram.com/christoph.j.weisser/)**
 - 🎵 **[TikTok – Statistics, Data Science & AI](https://www.tiktok.com/@profweisser)**
 - ✍️ **[Medium](https://medium.com/@christoph.j.weisser28)**
@@ -38,7 +38,7 @@ I work at the intersection of **Artificial Intelligence, Business Data Science, 
 
 ### 🎓 Data Science and Applied AI Education
 
-Why does statistics matter beyond the exam? On **[YouTube](https://www.youtube.com/@christoph.j.weisser)** and **[Instagram](https://www.instagram.com/christoph.j.weisser/)**, I share short educational videos connecting statistics, data science, and AI with real-world questions—through clear explanations, practical examples, and challenges to our intuition.
+Why does statistics matter beyond the exam? On **[YouTube](https://www.youtube.com/@profweisser)** and **[Instagram](https://www.instagram.com/christoph.j.weisser/)**, I share short educational videos connecting statistics, data science, and AI with real-world questions—through clear explanations, practical examples, and challenges to our intuition.
 
 For hands-on learning, explore my open teaching resources:
 
